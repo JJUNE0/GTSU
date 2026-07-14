@@ -1,0 +1,54 @@
+EXPORTS
+  ;***************************************************
+  ;Common Functions
+  ;****************************************************
+  Grab_Dynamic_fmiGetTypesPlatform @1
+  Grab_Dynamic_fmiGetVersion @2
+  Grab_Dynamic_fmiSetDebugLogging @3
+  Grab_Dynamic_fmiInstantiate @4
+  Grab_Dynamic_fmiFreeInstance @5
+  Grab_Dynamic_fmiSetupExperiment @6
+  Grab_Dynamic_fmiEnterInitializationMode @7
+  Grab_Dynamic_fmiExitInitializationMode @8
+  Grab_Dynamic_fmiTerminate @9
+  Grab_Dynamic_fmiReset @10
+  Grab_Dynamic_fmiGetReal @11
+  Grab_Dynamic_fmiGetInteger @12
+  Grab_Dynamic_fmiGetBoolean @13
+  Grab_Dynamic_fmiGetString @14
+  Grab_Dynamic_fmiSetReal @15
+  Grab_Dynamic_fmiSetInteger @16
+  Grab_Dynamic_fmiSetBoolean @17
+  Grab_Dynamic_fmiSetString @18
+  Grab_Dynamic_fmiGetFMUstate @19
+  Grab_Dynamic_fmiSetFMUstate @20
+  Grab_Dynamic_fmiFreeFMUstate @21
+  Grab_Dynamic_fmiSerializedFMUstateSize @22
+  Grab_Dynamic_fmiSerializeFMUstate @23
+  Grab_Dynamic_fmiDeSerializeFMUstate @24
+  Grab_Dynamic_fmiGetDirectionalDerivative @25
+  ;***************************************************
+  ;Functions for FMI for Model Exchange
+  ;****************************************************
+  Grab_Dynamic_fmiEnterEventMode @26
+  Grab_Dynamic_fmiNewDiscreteStates @27
+  Grab_Dynamic_fmiEnterContinuousTimeMode @28
+  Grab_Dynamic_fmiCompletedIntegratorStep @29
+  Grab_Dynamic_fmiSetTime @30
+  Grab_Dynamic_fmiSetContinuousStates @31
+  Grab_Dynamic_fmiGetDerivatives @32
+  Grab_Dynamic_fmiGetEventIndicators @33
+  Grab_Dynamic_fmiGetContinuousStates @34
+  Grab_Dynamic_fmiGetNominalsOfContinuousStates @35
+  ;***************************************************
+  ;Functions for FMI for Co-Simulation
+  ;****************************************************
+  Grab_Dynamic_fmiSetRealInputDerivatives @36
+  Grab_Dynamic_fmiGetRealOutputDerivatives @37
+  Grab_Dynamic_fmiDoStep @38
+  Grab_Dynamic_fmiCancelStep @39
+  Grab_Dynamic_fmiGetStatus @40
+  Grab_Dynamic_fmiGetRealStatus @41
+  Grab_Dynamic_fmiGetIntegerStatus @42
+  Grab_Dynamic_fmiGetBooleanStatus @43
+  Grab_Dynamic_fmiGetStringStatus @44

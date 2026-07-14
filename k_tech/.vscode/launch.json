@@ -1,0 +1,107 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+
+        {
+            "name": "train_bc, random_forest, no augmentation",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/train_bc.py",
+            "args" : ["--model" ,"random_forest"],
+            "console": "integratedTerminal"
+        },
+
+        {
+            "name": "train_bc, mlp, no augmentation",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/train_bc.py",
+            "args" : ["--model", "mlp"],
+            "console": "integratedTerminal"
+        },
+                {
+            "name": "train_bc, random_forest, augmentation",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/train_bc.py",
+            "args" : ["--model", "random_forest", "--data_augmentation"],
+            "console": "integratedTerminal"
+        },
+                {
+            "name": "train_bc, mlp, augmentation",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/train_bc.py",
+            "args" : ["--model", "mlp", "--data_augmentation"],
+            "console": "integratedTerminal"
+        },
+
+        {
+            "name": "play_bc, random_forest, no augmentation",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/play_bc.py",
+            "args" : ["--model" ,"random_forest"],
+            "console": "integratedTerminal"
+        },
+        {
+            "name": "play_bc, mlp, no augmentation",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/play_bc.py",
+            "args" : ["--model", "mlp"],
+            "console": "integratedTerminal"
+        },
+        {
+            "name": "play_bc, random_forest, augmentation",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/play_bc.py",
+            "args" : ["--model", "random_forest", "--data_augmentation"],
+            "console": "integratedTerminal"
+        },
+        {
+            "name": "play_bc, mlp, augmentation",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/play_bc.py",
+            "args" : ["--model", "mlp", "--data_augmentation"],
+            "console": "integratedTerminal"
+        },
+
+        {
+            "name": "plc test",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/plc_test_app.py",
+            "console": "integratedTerminal"
+        },
+
+        {
+            "name": "inference_test",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/inference_test.py",
+            "console": "integratedTerminal"
+        },
+
+        {
+            "name": "pc_to_plc",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/pc_to_plc.py",
+            "console": "integratedTerminal"
+        },
+
+                {
+            "name": "data_processing",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/data_processing.py",
+            "console": "integratedTerminal"
+        }
+    ]
+}

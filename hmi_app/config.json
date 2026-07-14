@@ -1,0 +1,144 @@
+{
+"plc_to_pc_tags": [
+    {
+      "name": "plc_trolley_dir",
+      "type": "INT",
+      "format": "<h",
+      "offset": 0,
+      "size": 2,
+      "default": 1
+    },
+    {
+      "name": "plc_hoist_dir",
+      "type": "INT",
+      "format": "<h",
+      "offset": 2,
+      "size": 2,
+      "default": 1
+    },
+    {
+      "name": "plc_gantry_dir",
+      "type": "INT",
+      "format": "<h",
+      "offset": 4,
+      "size": 2,
+      "default": 1
+    },
+    {
+      "name": "plc_trolley_pos",
+      "type": "REAL",
+      "format": "<f",
+      "offset": 20,
+      "size": 4,
+      "default": 0.0
+    },
+    {
+      "name": "plc_hoist_pos",
+      "type": "REAL",
+      "format": "<f",
+      "offset": 24,
+      "size": 4,
+      "default": 0.0
+    },
+    {
+      "name": "plc_gantry_pos",
+      "type": "REAL",
+      "format": "<f",
+      "offset": 28,
+      "size": 4,
+      "default": 0.0
+    },
+    {
+      "name": "plc_trolley_speed",
+      "type": "REAL",
+      "format": "<f",
+      "offset": 32,
+      "size": 4,
+      "default": 0
+    },
+    {
+      "name": "plc_hoist_speed",
+      "type": "REAL",
+      "format": "<f",
+      "offset": 36,
+      "size": 4,
+      "default": 0
+    },
+    {
+      "name": "plc_gantry_speed",
+      "type": "REAL",
+      "format": "<f",
+      "offset": 40,
+      "size": 4,
+      "default": 0
+    },
+        {
+      "name": "joistick_trolley",
+      "type": "INT",
+      "format": "<h",
+      "offset": 44,
+      "size": 2,
+      "default": 0
+    },
+    {
+      "name": "joistick_hoist",
+      "type": "INT",
+      "format": "<h",
+      "offset": 46,
+      "size": 2,
+      "default": 0
+    }
+  ],
+
+  "pc_to_plc_tags": [
+    {
+      "name": "trolleyDir",
+      "type": "INT",
+      "format": "<h",
+      "offset": 0,
+      "size": 2,
+      "default": 1
+    },
+    {
+      "name": "trolleySpeed",
+      "type": "INT",
+      "format": "<h",
+      "offset": 4,
+      "size": 2,
+      "default": 0
+    },
+    {
+      "name": "hoistDir",
+      "type": "INT",
+      "format": "<h",
+      "offset": 6,
+      "size": 2,
+      "default": 1
+    },
+    {
+      "name": "hoistSpeed",
+      "type": "INT",
+      "format": "<h",
+      "offset": 10,
+      "size": 2,
+      "default": 0
+    },
+    {
+      "name": "gantryDir",
+      "type": "INT",
+      "format": "<h",
+      "offset": 12,
+      "size": 2,
+      "default": 1
+    },
+    {
+      "name": "gantrySpeed",
+      "type": "INT",
+      "format": "<h",
+      "offset": 16,
+      "size": 2,
+      "default": 0
+    }
+  ]
+}
+

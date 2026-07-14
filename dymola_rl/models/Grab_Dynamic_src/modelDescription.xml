@@ -1,0 +1,531 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<fmiModelDescription
+  fmiVersion="2.0"
+  modelName="Grab_Dynamic"
+  guid="{3c977fae-9c83-4f40-9709-3eacd7351f14}"
+  description="GTSU model using dynamic equations"
+  version=""
+  generationTool="OpenModelica Compiler OpenModelica v1.25.1 (64-bit)"
+  generationDateAndTime="2025-09-17T10:18:31Z"
+  variableNamingConvention="structured"
+  numberOfEventIndicators="2">
+  <ModelExchange
+    modelIdentifier="Grab_Dynamic"
+    needsExecutionTool="false"
+    completedIntegratorStepNotNeeded="false"
+    canBeInstantiatedOnlyOncePerProcess="false"
+    canNotUseMemoryManagementFunctions="false"
+    canGetAndSetFMUstate="false"
+    canSerializeFMUstate="false"
+    providesDirectionalDerivative="false">
+    <SourceFiles>
+      <File name="Grab_Dynamic.c" />
+      <File name="Grab_Dynamic_functions.c" />
+      <File name="Grab_Dynamic_records.c" />
+      <File name="Grab_Dynamic_01exo.c" />
+      <File name="Grab_Dynamic_02nls.c" />
+      <File name="Grab_Dynamic_03lsy.c" />
+      <File name="Grab_Dynamic_04set.c" />
+      <File name="Grab_Dynamic_05evt.c" />
+      <File name="Grab_Dynamic_06inz.c" />
+      <File name="Grab_Dynamic_07dly.c" />
+      <File name="Grab_Dynamic_08bnd.c" />
+      <File name="Grab_Dynamic_09alg.c" />
+      <File name="Grab_Dynamic_10asr.c" />
+      <File name="Grab_Dynamic_11mix.c" />
+      <File name="Grab_Dynamic_12jac.c" />
+      <File name="Grab_Dynamic_13opt.c" />
+      <File name="Grab_Dynamic_14lnz.c" />
+      <File name="Grab_Dynamic_15syn.c" />
+      <File name="Grab_Dynamic_16dae.c" />
+      <File name="Grab_Dynamic_17inl.c" />
+      <File name="Grab_Dynamic_18spd.c" />
+      <File name="Grab_Dynamic_init_fmu.c" />
+      <File name="Grab_Dynamic_FMU.c" />
+      <File name="./gc/memory_pool.c" />
+      <File name="./gc/omc_gc.c" />
+      <File name="./util/base_array.c" />
+      <File name="./util/boolean_array.c" />
+      <File name="./util/context.c" />
+      <File name="./util/division.c" />
+      <File name="./util/doubleEndedList.c" />
+      <File name="./util/generic_array.c" />
+      <File name="./util/index_spec.c" />
+      <File name="./util/integer_array.c" />
+      <File name="./util/list.c" />
+      <File name="./util/modelica_string_lit.c" />
+      <File name="./util/modelica_string.c" />
+      <File name="./util/ModelicaUtilities.c" />
+      <File name="./util/omc_error.c" />
+      <File name="./util/omc_file.c" />
+      <File name="./util/omc_init.c" />
+      <File name="./util/omc_mmap.c" />
+      <File name="./util/omc_msvc.c" />
+      <File name="./util/omc_numbers.c" />
+      <File name="./util/parallel_helper.c" />
+      <File name="./util/rational.c" />
+      <File name="./util/real_array.c" />
+      <File name="./util/ringbuffer.c" />
+      <File name="./util/simulation_options.c" />
+      <File name="./util/string_array.c" />
+      <File name="./util/utility.c" />
+      <File name="./util/varinfo.c" />
+      <File name="./math-support/pivot.c" />
+      <File name="./simulation/jacobian_util.c" />
+      <File name="./simulation/omc_simulation_util.c" />
+      <File name="./simulation/options.c" />
+      <File name="./simulation/simulation_info_json.c" />
+      <File name="./simulation/simulation_omc_assert.c" />
+      <File name="./simulation/solver/delay.c" />
+      <File name="./simulation/solver/fmi_events.c" />
+      <File name="./simulation/solver/model_help.c" />
+      <File name="./simulation/solver/omc_math.c" />
+      <File name="./simulation/solver/spatialDistribution.c" />
+      <File name="./simulation/solver/stateset.c" />
+      <File name="./simulation/solver/synchronous.c" />
+      <File name="./simulation/solver/initialization/initialization.c" />
+      <File name="./meta/meta_modelica_catch.c" />
+    </SourceFiles>
+  </ModelExchange>
+  <CoSimulation
+    modelIdentifier="Grab_Dynamic"
+    needsExecutionTool="false"
+    canHandleVariableCommunicationStepSize="true"
+    canInterpolateInputs="true"
+    maxOutputDerivativeOrder="1"
+    canRunAsynchronuously = "false"
+    canBeInstantiatedOnlyOncePerProcess="false"
+    canNotUseMemoryManagementFunctions="false"
+    canGetAndSetFMUstate="false"
+    canSerializeFMUstate="false"
+    providesDirectionalDerivative="false">
+    <SourceFiles>
+      <File name="Grab_Dynamic.c" />
+      <File name="Grab_Dynamic_functions.c" />
+      <File name="Grab_Dynamic_records.c" />
+      <File name="Grab_Dynamic_01exo.c" />
+      <File name="Grab_Dynamic_02nls.c" />
+      <File name="Grab_Dynamic_03lsy.c" />
+      <File name="Grab_Dynamic_04set.c" />
+      <File name="Grab_Dynamic_05evt.c" />
+      <File name="Grab_Dynamic_06inz.c" />
+      <File name="Grab_Dynamic_07dly.c" />
+      <File name="Grab_Dynamic_08bnd.c" />
+      <File name="Grab_Dynamic_09alg.c" />
+      <File name="Grab_Dynamic_10asr.c" />
+      <File name="Grab_Dynamic_11mix.c" />
+      <File name="Grab_Dynamic_12jac.c" />
+      <File name="Grab_Dynamic_13opt.c" />
+      <File name="Grab_Dynamic_14lnz.c" />
+      <File name="Grab_Dynamic_15syn.c" />
+      <File name="Grab_Dynamic_16dae.c" />
+      <File name="Grab_Dynamic_17inl.c" />
+      <File name="Grab_Dynamic_18spd.c" />
+      <File name="Grab_Dynamic_init_fmu.c" />
+      <File name="Grab_Dynamic_FMU.c" />
+      <File name="./gc/memory_pool.c" />
+      <File name="./gc/omc_gc.c" />
+      <File name="./util/base_array.c" />
+      <File name="./util/boolean_array.c" />
+      <File name="./util/context.c" />
+      <File name="./util/division.c" />
+      <File name="./util/doubleEndedList.c" />
+      <File name="./util/generic_array.c" />
+      <File name="./util/index_spec.c" />
+      <File name="./util/integer_array.c" />
+      <File name="./util/list.c" />
+      <File name="./util/modelica_string_lit.c" />
+      <File name="./util/modelica_string.c" />
+      <File name="./util/ModelicaUtilities.c" />
+      <File name="./util/omc_error.c" />
+      <File name="./util/omc_file.c" />
+      <File name="./util/omc_init.c" />
+      <File name="./util/omc_mmap.c" />
+      <File name="./util/omc_msvc.c" />
+      <File name="./util/omc_numbers.c" />
+      <File name="./util/parallel_helper.c" />
+      <File name="./util/rational.c" />
+      <File name="./util/real_array.c" />
+      <File name="./util/ringbuffer.c" />
+      <File name="./util/simulation_options.c" />
+      <File name="./util/string_array.c" />
+      <File name="./util/utility.c" />
+      <File name="./util/varinfo.c" />
+      <File name="./math-support/pivot.c" />
+      <File name="./simulation/jacobian_util.c" />
+      <File name="./simulation/omc_simulation_util.c" />
+      <File name="./simulation/options.c" />
+      <File name="./simulation/simulation_info_json.c" />
+      <File name="./simulation/simulation_omc_assert.c" />
+      <File name="./simulation/solver/delay.c" />
+      <File name="./simulation/solver/fmi_events.c" />
+      <File name="./simulation/solver/model_help.c" />
+      <File name="./simulation/solver/omc_math.c" />
+      <File name="./simulation/solver/spatialDistribution.c" />
+      <File name="./simulation/solver/stateset.c" />
+      <File name="./simulation/solver/synchronous.c" />
+      <File name="./simulation/solver/initialization/initialization.c" />
+      <File name="./meta/meta_modelica_catch.c" />
+    </SourceFiles>
+  </CoSimulation>
+  <UnitDefinitions>
+    <Unit name="kg">
+      <BaseUnit kg="1" />
+    </Unit>
+    <Unit name="N">
+      <BaseUnit m="1" s="-2" kg="1" />
+    </Unit>
+    <Unit name="m/s">
+      <BaseUnit m="1" s="-1" />
+    </Unit>
+    <Unit name="s-2">
+      <BaseUnit s="-2" />
+    </Unit>
+    <Unit name="m.s-1">
+      <BaseUnit m="1" s="-1" />
+    </Unit>
+    <Unit name="Hz">
+      <BaseUnit s="-1" />
+    </Unit>
+    <Unit name="rad/s">
+      <BaseUnit s="-1" />
+    </Unit>
+    <Unit name="m">
+      <BaseUnit m="1" />
+    </Unit>
+    <Unit name="rad">
+      <BaseUnit />
+    </Unit>
+  </UnitDefinitions>
+  <LogCategories>
+    <Category name="logEvents" />
+    <Category name="logSingularLinearSystems" />
+    <Category name="logNonlinearSystems" />
+    <Category name="logDynamicStateSelection" />
+    <Category name="logStatusWarning" />
+    <Category name="logStatusDiscard" />
+    <Category name="logStatusError" />
+    <Category name="logStatusFatal" />
+    <Category name="logStatusPending" />
+    <Category name="logAll" />
+    <Category name="logFmi2Call" />
+  </LogCategories>
+  <DefaultExperiment startTime="0.0" stopTime="1.0" tolerance="1e-6" stepSize="0.002"/>
+  <ModelVariables>
+  <!-- Index of variable = "1" -->
+  <ScalarVariable
+    name="_D_outputAlias_theta"
+    valueReference="0"
+    description="Angle of the wire rope(rad)"
+    >
+    <Real unit="rad"/>
+  </ScalarVariable>
+  <!-- Index of variable = "2" -->
+  <ScalarVariable
+    name="_D_outputAlias_xt"
+    valueReference="1"
+    description="Position of the trolley(m)"
+    initial="exact">
+    <Real start="0.0" unit="m"/>
+  </ScalarVariable>
+  <!-- Index of variable = "3" -->
+  <ScalarVariable
+    name="L"
+    valueReference="2"
+    description="Length of the wire rope(m)"
+    >
+    <Real unit="m"/>
+  </ScalarVariable>
+  <!-- Index of variable = "4" -->
+  <ScalarVariable
+    name="omega"
+    valueReference="3"
+    description="Angular velocity of wire rope(rad/s)"
+    initial="exact">
+    <Real start="0.0" unit="rad/s"/>
+  </ScalarVariable>
+  <!-- Index of variable = "5" -->
+  <ScalarVariable
+    name="der(_D_outputAlias_theta)"
+    valueReference="4"
+    description="der(Angle of the wire rope(rad))"
+    >
+    <Real derivative="1" unit="Hz"/>
+  </ScalarVariable>
+  <!-- Index of variable = "6" -->
+  <ScalarVariable
+    name="der(_D_outputAlias_xt)"
+    valueReference="5"
+    description="der(Position of the trolley(m))"
+    >
+    <Real derivative="2" unit="m.s-1"/>
+  </ScalarVariable>
+  <!-- Index of variable = "7" -->
+  <ScalarVariable
+    name="der(L)"
+    valueReference="6"
+    description="der(Length of the wire rope(m))"
+    >
+    <Real derivative="3" unit="m.s-1"/>
+  </ScalarVariable>
+  <!-- Index of variable = "8" -->
+  <ScalarVariable
+    name="der(omega)"
+    valueReference="7"
+    description="der(Angular velocity of wire rope(rad/s))"
+    >
+    <Real derivative="4" unit="s-2"/>
+  </ScalarVariable>
+  <!-- Index of variable = "9" -->
+  <ScalarVariable
+    name="at"
+    valueReference="12"
+    description="Trolley acceleration(m/s.2)"
+    causality="input"
+    >
+    <Real start="0.0"/>
+  </ScalarVariable>
+  <!-- Index of variable = "10" -->
+  <ScalarVariable
+    name="dL"
+    valueReference="13"
+    description="(Un)winding speed of the wire rope(m)"
+    causality="input"
+    >
+    <Real start="0.0" unit="m/s"/>
+  </ScalarVariable>
+  <!-- Index of variable = "11" -->
+  <ScalarVariable
+    name="fd"
+    valueReference="14"
+    description="Load disturbance(N)"
+    causality="input"
+    >
+    <Real start="0.0"/>
+  </ScalarVariable>
+  <!-- Index of variable = "12" -->
+  <ScalarVariable
+    name="ft"
+    valueReference="15"
+    description="Trolley motor force(N)"
+    >
+    <Real unit="N"/>
+  </ScalarVariable>
+  <!-- Index of variable = "13" -->
+  <ScalarVariable
+    name="h"
+    valueReference="16"
+    description="Height of grab above the target position(m)"
+    >
+    <Real unit="m"/>
+  </ScalarVariable>
+  <!-- Index of variable = "14" -->
+  <ScalarVariable
+    name="theta"
+    valueReference="17"
+    description="Angle of the wire rope(rad)"
+    causality="output"
+    >
+    <Real unit="rad"/>
+  </ScalarVariable>
+  <!-- Index of variable = "15" -->
+  <ScalarVariable
+    name="vt"
+    valueReference="18"
+    description="Speed of the trolley(m/s)"
+    causality="input"
+    >
+    <Real start="0.0" unit="m/s"/>
+  </ScalarVariable>
+  <!-- Index of variable = "16" -->
+  <ScalarVariable
+    name="xg"
+    valueReference="19"
+    description="Position of the grab(m)"
+    causality="output"
+    >
+    <Real unit="m"/>
+  </ScalarVariable>
+  <!-- Index of variable = "17" -->
+  <ScalarVariable
+    name="xt"
+    valueReference="20"
+    description="Position of the trolley(m)"
+    causality="output"
+    >
+    <Real unit="m"/>
+  </ScalarVariable>
+  <!-- Index of variable = "18" -->
+  <ScalarVariable
+    name="yg"
+    valueReference="21"
+    description="Position of the grab(m)"
+    causality="output"
+    >
+    <Real unit="m"/>
+  </ScalarVariable>
+  <!-- Index of variable = "19" -->
+  <ScalarVariable
+    name="xg_final"
+    valueReference="24"
+    variability="discrete"
+    causality="output"
+    >
+    <Real/>
+  </ScalarVariable>
+  <!-- Index of variable = "20" -->
+  <ScalarVariable
+    name="yg_final"
+    valueReference="25"
+    description="Final coordinate of grab(m)"
+    variability="discrete"
+    causality="output"
+    >
+    <Real/>
+  </ScalarVariable>
+  <!-- Index of variable = "21" -->
+  <ScalarVariable
+    name="L0"
+    valueReference="26"
+    description="Initial length of wire rope(m)"
+    variability="fixed"
+    causality="parameter"
+    >
+    <Real start="12.0" unit="m"/>
+  </ScalarVariable>
+  <!-- Index of variable = "22" -->
+  <ScalarVariable
+    name="L_offset"
+    valueReference="27"
+    description="Offset position from trolley to grab(m)"
+    variability="fixed"
+    causality="parameter"
+    >
+    <Real start="12.0" unit="m"/>
+  </ScalarVariable>
+  <!-- Index of variable = "23" -->
+  <ScalarVariable
+    name="dg"
+    valueReference="28"
+    description="Friction coefficient of the grab(kg/s)"
+    variability="fixed"
+    causality="parameter"
+    >
+    <Real start="0.01"/>
+  </ScalarVariable>
+  <!-- Index of variable = "24" -->
+  <ScalarVariable
+    name="dt"
+    valueReference="29"
+    description="Friction coefficient of the trolley(kg/s)"
+    variability="fixed"
+    causality="parameter"
+    >
+    <Real start="0.5"/>
+  </ScalarVariable>
+  <!-- Index of variable = "25" -->
+  <ScalarVariable
+    name="eps"
+    valueReference="30"
+    description="epsilon (small value)"
+    variability="fixed"
+    causality="parameter"
+    >
+    <Real start="1e-4"/>
+  </ScalarVariable>
+  <!-- Index of variable = "26" -->
+  <ScalarVariable
+    name="mg"
+    valueReference="31"
+    description="Mass of grab(kg)"
+    variability="fixed"
+    causality="parameter"
+    >
+    <Real start="27000.0" min="0.0" unit="kg"/>
+  </ScalarVariable>
+  <!-- Index of variable = "27" -->
+  <ScalarVariable
+    name="ml"
+    valueReference="32"
+    description="Mass of load(kg)"
+    variability="fixed"
+    causality="parameter"
+    >
+    <Real start="28000.0" min="0.0" unit="kg"/>
+  </ScalarVariable>
+  <!-- Index of variable = "28" -->
+  <ScalarVariable
+    name="mt"
+    valueReference="33"
+    description="Mass of trolley(kg)"
+    variability="fixed"
+    causality="parameter"
+    >
+    <Real start="58000.0" min="0.0" unit="kg"/>
+  </ScalarVariable>
+  <!-- Index of variable = "29" -->
+  <ScalarVariable
+    name="target_x"
+    valueReference="34"
+    variability="fixed"
+    causality="parameter"
+    >
+    <Real start="5.0" unit="m"/>
+  </ScalarVariable>
+  <!-- Index of variable = "30" -->
+  <ScalarVariable
+    name="target_y"
+    valueReference="35"
+    description="Target position of grab(m)"
+    variability="fixed"
+    causality="parameter"
+    >
+    <Real start="-45.0" unit="m"/>
+  </ScalarVariable>
+  <!-- Index of variable = "31" -->
+  <ScalarVariable
+    name="theta0"
+    valueReference="36"
+    description="Initial angle of wire rope(rad)"
+    variability="fixed"
+    causality="parameter"
+    >
+    <Real start="0.0" unit="rad"/>
+  </ScalarVariable>
+  <!-- Index of variable = "32" -->
+  <ScalarVariable
+    name="done"
+    valueReference="2"
+    description="Flag whether the simulation is done."
+    variability="discrete"
+    >
+    <Boolean/>
+  </ScalarVariable>
+  </ModelVariables>
+  <ModelStructure>
+    <Outputs>
+      <Unknown index="14" dependencies="1" dependenciesKind="dependent" />
+      <Unknown index="16" dependencies="1 2 3" dependenciesKind="dependent dependent dependent" />
+      <Unknown index="17" dependencies="2" dependenciesKind="dependent" />
+      <Unknown index="18" dependencies="1 3" dependenciesKind="dependent dependent" />
+    </Outputs>
+    <Derivatives>
+      <Unknown index="5" dependencies="4" dependenciesKind="dependent" />
+      <Unknown index="6" dependencies="15" dependenciesKind="dependent" />
+      <Unknown index="7" dependencies="1 3 10" dependenciesKind="dependent dependent dependent" />
+      <Unknown index="8" dependencies="1 3 4 9 11 15" dependenciesKind="dependent dependent dependent dependent dependent dependent" />
+    </Derivatives>
+    <InitialUnknowns>
+      <Unknown index="1" dependencies="31" dependenciesKind="dependent" />
+      <Unknown index="3" dependencies="21" dependenciesKind="dependent" />
+      <Unknown index="5" dependencies="4" dependenciesKind="dependent" />
+      <Unknown index="6" dependencies="15" dependenciesKind="dependent" />
+      <Unknown index="7" dependencies="10" dependenciesKind="dependent" />
+      <Unknown index="8" dependencies="4 9 11 15 21 23 24 26 28 31" dependenciesKind="dependent dependent dependent dependent dependent dependent dependent dependent dependent dependent" />
+      <Unknown index="14" dependencies="31" dependenciesKind="dependent" />
+      <Unknown index="16" dependencies="2 21 31" dependenciesKind="dependent dependent dependent" />
+      <Unknown index="17" dependencies="2" dependenciesKind="dependent" />
+      <Unknown index="18" dependencies="21 31" dependenciesKind="dependent dependent" />
+    </InitialUnknowns>
+  </ModelStructure>
+</fmiModelDescription>

@@ -1,0 +1,10 @@
+# 카메라 장치확인
+ls -l /dev/video*
+lsusb
+fuser -k /dev/video1
+
+# virtual env
+sudo apt install python3.10-venv
+python3 -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
